@@ -1,0 +1,30 @@
+<?php
+// SPDX-License-Identifier: GPL-3.0-or-later
+return array(
+    'language' => 'de_DE',
+    'plural-forms' => 'nplurals=2; plural=(n != 1);',
+    'messages' => array(
+        'Check a local XLSX for hidden sheets, rows, columns and cell notes before uploading it separately.' => 'Vor dem separaten Hochladen eine lokale XLSX auf ausgeblendete Blätter, Zeilen, Spalten und Zellnotizen prüfen.',
+        'Check XLSX before upload' => 'XLSX vor Upload prüfen',
+        'You cannot upload files.' => 'Sie dürfen keine Dateien hochladen.',
+        'Choose one XLSX from your device.' => 'Wählen Sie eine XLSX auf Ihrem Gerät aus.',
+        'Ready for a local check. No file has been uploaded.' => 'Bereit zur lokalen Prüfung. Es wurde keine Datei hochgeladen.',
+        'Checking the selected workbook…' => 'Die ausgewählte Mappe wird geprüft …',
+        'Not checked. Select one nonempty XLSX up to 10 MiB.' => 'Nicht geprüft. Wählen Sie eine nicht leere XLSX bis 10 MiB aus.',
+        'Not checked. The workbook is unreadable, unsupported or exceeds a check limit.' => 'Nicht geprüft. Die Mappe ist unlesbar, wird nicht unterstützt oder überschreitet eine Prüfgrenze.',
+        'Sheets' => 'Blätter',
+        'Findings' => 'Fundstellen',
+        'Sheet' => 'Blatt',
+        'Hidden sheet' => 'Ausgeblendetes Blatt',
+        'Hidden row' => 'Ausgeblendete Zeile',
+        'Hidden columns' => 'Ausgeblendete Spalten',
+        'Cell note' => 'Zellnotiz',
+        'This page checks a local copy in your browser. It never uploads the file. Other upload paths run independently.' => 'Diese Seite prüft eine lokale Kopie im Browser. Sie lädt keine Datei hoch. Andere Uploadwege laufen unabhängig davon.',
+        'Checks hidden sheets, rows, columns and classic cell notes. Sheet numbers include hidden sheets.' => 'Geprüft werden ausgeblendete Blätter, Zeilen und Spalten sowie klassische Zellnotizen. Die Blattzählung umfasst ausgeblendete Blätter.',
+        'XLSX file (up to 10 MiB)' => 'XLSX-Datei (bis 10 MiB)',
+        'Check locally' => 'Lokal prüfen',
+        'Clear' => 'Zurücksetzen',
+        'Not checked. A current browser with JavaScript is required.' => 'Nicht geprüft. Ein aktueller Browser mit JavaScript ist erforderlich.',
+        'An empty report does not establish that publishing is safe. Review all contents, check again after edits and upload the reviewed copy separately if appropriate.' => 'Ein leerer Bericht erteilt keine Freigabe. Prüfen Sie alle Inhalte, wiederholen Sie die Prüfung nach Änderungen und laden Sie die geprüfte Fassung bei Bedarf separat hoch.',
+    ),
+);
